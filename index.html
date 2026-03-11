@@ -522,7 +522,7 @@ html,body{width:100%;background:radial-gradient(ellipse at 50% 30%,#3d1a0a,#1a08
       // auto-scroll to details section after photo is seen
       setTimeout(function(){
         document.getElementById('details').scrollIntoView({ behavior: 'smooth' });
-      }, 2200);
+      }, 10000);
     }, 600);
   }
 
@@ -538,7 +538,7 @@ html,body{width:100%;background:radial-gradient(ellipse at 50% 30%,#3d1a0a,#1a08
   }
 
   // Auto-open 3.5s ring countdown
-  var DELAY = 3500;
+  var DELAY = 15000;
   var ring = document.getElementById('ring-c');
   requestAnimationFrame(function(){
     requestAnimationFrame(function(){
